@@ -9,4 +9,4 @@ The app source code is **not** in this repository.
 - [Privacy Policy](https://leexuanxuan95-dev.github.io/roommate/privacy.html)
 - [Terms of Use](https://leexuanxuan95-dev.github.io/roommate/terms.html)
 
-Contact: support@roommate.app
+Contact: jasperabundant@gmail.com
